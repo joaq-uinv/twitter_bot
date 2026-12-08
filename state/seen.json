@@ -303,13 +303,13 @@
     2117270816589058310
   ],
   "bootstrapped": true,
-  "outage_notified": false,
+  "outage_notified": true,
   "last_success": "2026-12-08T01:21:12.634806+00:00",
   "paused_since": null,
   "update_offset": 195385410,
   "announced": true,
   "last_check": {
-    "at": "2026-12-08T01:21:30.280985+00:00",
-    "sent": 10
+    "at": "2026-12-08T12:09:17.641117+00:00",
+    "sent": 0
   }
 }
