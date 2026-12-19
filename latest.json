@@ -1,0 +1,34 @@
+{
+  "round": {
+    "t": "2026-12-19T11:57:55+00:00",
+    "reference": null,
+    "in_use_healthy": 0,
+    "in_use_total": 4,
+    "at_risk": true
+  },
+  "episode": {
+    "at_risk_since": "2026-12-08T01:56:08+00:00"
+  },
+  "discovery": {
+    "last_ok": "2026-12-19T11:57:55+00:00",
+    "accepted": 9,
+    "rejected": 0,
+    "candidates": [
+      "nitter.netbub.com",
+      "nitter.r4fo.com",
+      "nitter.catsarch.com",
+      "nitter.ip6arpa.uk",
+      "nitter.tiekoetter.com",
+      "nitter.mizuki.st",
+      "nitter.click",
+      "shitter.privacy2026.st",
+      "xcopy.uk"
+    ]
+  },
+  "warnings": {
+    "nitter.mie.foundation": "2026-12-11T09:12:51+00:00",
+    "nitter.kareem.one": "2026-12-08T18:15:13+00:00",
+    "nitter.jaydenha.uk": "2026-11-24T09:50:00+00:00",
+    "nitter.meowing.monster": "2026-11-05T06:40:56+00:00"
+  }
+}
